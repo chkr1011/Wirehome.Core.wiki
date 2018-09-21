@@ -1,4 +1,3 @@
-# Installation
 Wirehome.Core supports running in Windows or Linux (Raspberry Pi etc.). In both cases .NET Core 2.1+ must be installed on the machine. Also the ASP.NET extension must be installed.
 
 # Linux
