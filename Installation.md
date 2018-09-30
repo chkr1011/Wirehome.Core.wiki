@@ -8,6 +8,13 @@ The following 3rd-Party applications are required:
 2. screen
 3. MariaDB
 
+## Autostart on Raspberry Pi (Raspbian)
+To ensure that Wirehome.Core will start after the device has rebooted the following line must be added to the file `/etc/rc.local`.
+
+> sudo sh /opt/wirehome/rund.sh
+
+The script will start a new `screen` session with ID `main` and starts Wirehome.Core inside the `screen` session. It is possible to attach to the exising session via SSH (`sudo screen -R`).
+
 # Windows
 The location of the binaries is not forced at the moment. The configuration files are stored in `%APPDATA%\Wirehome`. Wirehome.Core will create the data directory automatically.
 
