@@ -1,4 +1,5 @@
 **Getting Started**
+- [**Concept and strategy of Wirehome.Core**](Concept-and-strategy-of-Wirehome)
 - [**Prerequisite**](Prerequisite)
 - [**Running on Raspberry Pi**](Running-on-Raspberry-Pi)
 - [**Running on Windows**](Running-on-Windows)
