@@ -1,14 +1,6 @@
 Wirehome.Core supports running in Windows or Linux (Raspberry Pi etc.). In both cases .NET Core 2.1+ must be installed on the machine. Also the ASP.NET extension must be installed.
 
 
-
-# Windows
-The location of the binaries is not forced at the moment. The configuration files are stored in `%APPDATA%\Wirehome`. Wirehome.Core will create the data directory automatically.
-
-The following 3rd-Party applications are required:
-1. .NET Core 2.1 (including ASP.NET 2.1 workload)
-2. MariaDB
-
 # Wirehome.App
 The WebApp of Wirehome (Wirehome.App) is not bundled in the binaries. It is required to copy all files from `Wirehome.App.Old` to the directory `WebApp` in the bin directory.
 
