@@ -5,7 +5,7 @@
 - [**Deployment**](Deployment)
 
 **Using the API**
-- [**General**](ApiGeneral)
+- [**General**](Using-the-API)
 
 **Using the Smartphone App**
-- [**General**](AppGeneral)
+- [**General**](Using-the-Smartphone-App)
