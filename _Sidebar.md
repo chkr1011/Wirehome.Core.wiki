@@ -1,6 +1,6 @@
 **Getting Started**
 - [**Prerequisite**](Prerequisite)
-- [**Running on Raspberry Pi**](RunningOnRaspberryPi)
+- [**Running on Raspberry Pi**](Running-on-Raspberry-Pi)
 - [**Running on Windows**](RunningOnWindows)
 - [**Deployment**](Deployment)
 
