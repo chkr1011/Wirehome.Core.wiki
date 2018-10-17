@@ -1,0 +1,2 @@
+# Linux
+The binaries of Wirehome.Core should be written (vis SMB, SSH etc.) to `/opt/wirehome`. The configuration files etc. are stored in `/etc/wirehome`. Wirehome.Core will create the data directory automatically.
