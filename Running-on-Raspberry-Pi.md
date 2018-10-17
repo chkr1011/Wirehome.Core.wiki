@@ -65,12 +65,12 @@ sudo mkdir /opt/dotnet
 sudo tar -xvf runtime.tar.gz -C /opt/dotnet/
 sudo tar -xvf asp.net.tar.gz -C /opt/dotnet/
 
+# Create symbolic link for .NET.
+sudo ln -s /opt/dotnet/dotnet /usr/local/bin
+
 # Create Wirehome directories.
 sudo mkdir /opt/wirehome
 sudo mkdir /etc/wirehome
-
-# Create symbolic link.
-sudo ln -s /opt/dotnet/dotnet /usr/local/bin
 
 # Register Wirehome.Core daemon for autostart.
 sudo sed -i "20i # Start Wirehome.Core daemon" /etc/rc.local
