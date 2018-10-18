@@ -24,7 +24,8 @@ sudo apt-get -y install mariadb-server
 
 # Configure MariaDB.
 sudo mysql -e 'CREATE DATABASE WirehomeHistory'
-sudo mysql -e 'CREATE USER "wirehome" IDENTIFIED BY "w1r3h0me"'
+sudo mysql -e 'CREATE USER "wirehome" IDENTIFIED BY "w1r3h0m3"'
+sudo mysql -e 'GRANT ALL PRIVILEGES ON WirehomeHistory.* TO "wirehome"'
 
 # Install SMB for file upload and editing.
 sudo apt-get -y install samba
@@ -77,7 +78,7 @@ sudo sed -i "20i # Start Wirehome.Core daemon" /etc/rc.local
 sudo sed -i "21i /opt/wirehome/rund.sh" /etc/rc.local
 
 # Set the hostname of the Pi to 'wirehome'
-sudo hostname -b wirehome
+echo "wirehome" | sudo tee /etc/hostname
 
 # Set IP of the Pi matching to LAN (if required).
 sudo nano /etc/network/interfaces
