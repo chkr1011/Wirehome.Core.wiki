@@ -10,3 +10,9 @@
 
 **Using the Smartphone App**
 - [**General**](Using-the-Smartphone-App)
+
+**Tutorials**(Tutorials)
+- [**Downloading plugins**](Downloading-Plugins)
+- [**Setup Open Weather Map Service**](Setup-Open-Weather-App-Service)
+- [**Setup GPIO LED lamp**](Setup-GPIO-LED-lamp)
+- [**Setup GPIO button**](Setup-GPIO-button)
