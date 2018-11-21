@@ -10,7 +10,7 @@ The following picture shows the relationship between all parts of a component.
 </p>
 
 # Status
-Every component has a status which is a dictionary with key/value-pairs. The supported types for a value are `string`, `number`, `boolean` and `null`. The keys are defined in a separate document (https://github.com/chkr1011/Wirehome.Core/blob/master/docs/Status.md). A component logic or adapter can define own keys but it is recommended to use the buil-in ones in Wirehome.Core.
+Every component has a status which is a dictionary with key/value-pairs. The supported types for a value are `string`, `number`, `boolean` and `null`. The keys are defined in a separate document (https://github.com/chkr1011/Wirehome.Core/blob/master/docs/Status.md). A component logic or adapter can define own keys but it is recommended to use the built-in ones in Wirehome.Core.
 
 The status of a lamp may contain the following status items:
 ```
