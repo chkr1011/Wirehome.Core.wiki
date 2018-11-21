@@ -1,5 +1,6 @@
 **Getting Started**
 - [**Concept and strategy of Wirehome**](Concept-and-strategy-of-Wirehome)
+- [**Concept of Components**](Concept-of-Components)
 - [**Prerequisite**](Prerequisite)
 - [**Running on Raspberry Pi**](Running-on-Raspberry-Pi)
 - [**Running on Windows**](Running-on-Windows)
