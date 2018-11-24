@@ -8,7 +8,7 @@ Wirehome consists of several concepts which are described in the following table
 |------|-------------|
 | Wirehome | The name of the whole project. |
 | Wirehome.Core | The service which runs on e.g. a Raspberry Pi. |
-| Wirehome.Repository | The public repository at GitHub which hosts all plugins for Wirehome.Core. |
+| Wirehome.Packages| The public repository at GitHub which hosts all packages for Wirehome.Core. |
 | Wirehome.Plugin | An entity from the Wirehome.Repository which can be a service, tool etc. |
 | Wirehome.Cloud | The cloud backend of Wirehome.Core which is hosted in Microsoft Azure. |
 | Wirehome.App | The HTML based App which can be used to interact with Wirehome.Core. |
