@@ -13,7 +13,7 @@
 - [**General**](Using-the-Smartphone-App)
 
 **Tutorials**
-- [**Downloading plugins**](Downloading-Plugins)
+- [**Download packages**](Downloading-packages)
 - [**Setup Open Weather Map Service**](Setup-Open-Weather-App-Service)
 - [**Setup GPIO LED lamp**](Setup-GPIO-LED-lamp)
 - [**Setup GPIO button**](Setup-GPIO-button)
