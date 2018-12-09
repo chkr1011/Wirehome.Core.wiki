@@ -58,10 +58,11 @@ echo "force user = root" | sudo tee -a /etc/samba/smb.conf
 sudo apt-get -y install libunwind8 gettext
 
 # Download .NET files.
-wget -O runtime.tar.gz https://download.visualstudio.microsoft.com/download/pr/4d555219-1f04-47c6-90e5-8b3ff8989b9c/0798763e6e4b98a62846116f997d046e/dotnet-runtime-2.1.5-linux-arm.tar.gz
-wget -O asp.net.tar.gz https://download.visualstudio.microsoft.com/download/pr/6253ecc6-4af6-42ac-a965-33a864a79a3b/b4ba7e62c5318106fd55aaa17b4335de/aspnetcore-runtime-2.1.5-linux-arm.tar.gz
+wget -O runtime.tar.gz https://download.visualstudio.microsoft.com/download/pr/a3f3e38e-246a-4eab-8da3-63f9cd1b1c13/c2e795a9bb03bc75d3cfa767f3f77310/dotnet-runtime-2.2.0-linux-arm.tar.gz
+wget -O asp.net.tar.gz https://download.visualstudio.microsoft.com/download/pr/860e937d-aa99-4047-b957-63b4cba047de/da5ed8a5e7c1ac3b4f3d59469789adac/aspnetcore-runtime-2.2.0-linux-arm.tar.gz
 
 # Extract .NET files.
+sudo rm -rf /opt/dotnet
 sudo mkdir /opt/dotnet
 sudo tar -xvf runtime.tar.gz -C /opt/dotnet/
 sudo tar -xvf asp.net.tar.gz -C /opt/dotnet/
