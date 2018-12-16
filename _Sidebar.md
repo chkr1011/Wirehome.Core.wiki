@@ -18,4 +18,5 @@
 - [**Setup GPIO LED lamp**](Setup-GPIO-LED-lamp)
 - [**Setup GPIO button**](Setup-GPIO-button)
 
-- [**Package SDK**](Package-SDK)
+**Package SDK**
+**Python proxies**
