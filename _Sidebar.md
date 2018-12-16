@@ -19,5 +19,5 @@
 - [**Setup GPIO button**](Setup-GPIO-button)
 
 **Package SDK**
-**Files**
-**Python proxies**
+- [**Files**](Package-SDK-Files)
+- [**Python proxies**](Package-SDK-Python-proxies)
